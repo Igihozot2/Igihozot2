@@ -1,3 +1,3 @@
 # Theophilla Igihozo
 
-Data Scientist & Public Health professional using ML and biostatistics to predict disease. Seeking PhD in Epidemiology/Biostatistics; AI-driven surveillance.
+I'm a Data Scientist and Public Health professional focused on using machine learning, epidemiology and biostatistics to predict and prevent disease. My recent work applied ML to tuberculosis prevalence and risk factors among high-risk groups in Kigali health facilities. I'm actively seeking a PhD in Epidemiology/Biostatistics, focused on AI-driven disease surveillance and outbreak prediction.
